@@ -1,6 +1,7 @@
 package monitoramento;
 import java.util.Random;
 
+// Sensor de radiação - implementa a interface Sensor
 public class SensorRadiacao implements Sensor {
     private double limiteMin = 0;
     private double limiteMax = 5;
@@ -8,12 +9,12 @@ public class SensorRadiacao implements Sensor {
 
     @Override
     public double lerValor() {
-        return random.nextDouble() * 10;
+        return random.nextDouble() * 10; // Valor aleatório entre 0 e 10
     }
 
     @Override
     public boolean verificarFuncionamento() {
-        return random.nextDouble() > 0.15;
+        return random.nextDouble() > 0.15; // 85% de chance de estar ok
     }
 
     @Override

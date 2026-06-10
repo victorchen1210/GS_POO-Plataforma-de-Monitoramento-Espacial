@@ -1,6 +1,7 @@
 package monitoramento;
 import java.util.Random;
 
+// Sensor de pressão - implementa a interface Sensor
 public class SensorPressao implements Sensor {
     private double limiteMin = 80;
     private double limiteMax = 120;
@@ -8,7 +9,7 @@ public class SensorPressao implements Sensor {
 
     @Override
     public double lerValor() {
-        return 50 + random.nextDouble() * 150;
+        return 50 + random.nextDouble() * 150; // Valor aleatório entre 50 e 200
     }
 
     @Override

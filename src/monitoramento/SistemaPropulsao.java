@@ -1,5 +1,6 @@
 package monitoramento;
 
+// Classe abstrata - molde para todos os sistemas de propulsão
 public abstract class SistemaPropulsao {
     protected String nome;
     protected boolean ligado;
@@ -22,6 +23,7 @@ public abstract class SistemaPropulsao {
         System.out.println(nome + " desligado.");
     }
 
+    // Validação: potência só entre 0 e 100
     public void setPotencia(int potencia) {
         if (potencia >= 0 && potencia <= 100) {
             this.potencia = potencia;
@@ -31,6 +33,7 @@ public abstract class SistemaPropulsao {
         }
     }
 
+    // Métodos abstratos - cada tipo de propulsão calcula diferente
     public abstract double calcularEmpuxo();
     public abstract void acelerar();
 }
